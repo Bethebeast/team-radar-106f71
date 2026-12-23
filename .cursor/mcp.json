@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "integration-hub": {
+      "command": "node",
+      "args": ["./tools/mcp-server.js"],
+      "env": {
+        "REQUEST_ID": "5166ae2b-a1fe-491a-abf4-9944a59772b5",
+        "EXAMPLE_KEY": "<api-key>",
+        "AWS_ACCESS_KEY_ID": "AKIAREGRI3P5UTXJ4JQJ",
+        "AWS_SECRET_ACCESS_KEY": "RHun3z/wL2dAQXGTbbxIXBsFhVMtKrncsJ6Mxhgr"
+      }
+    }
+  }
+}
